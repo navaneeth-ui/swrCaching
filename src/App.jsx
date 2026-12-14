@@ -22,4 +22,5 @@ export default function App(){
       <PostViewer postId={postId}/>
     </div>
   )
-}
+}//hook1
+//hook 2 
